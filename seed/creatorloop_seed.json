@@ -1,0 +1,78 @@
+{
+  "profiles": [
+    {
+      "authSubject": "demo|maya",
+      "name": "Maya Rivers",
+      "niche": "Creator Education",
+      "language": "English",
+      "youtubeChannelLink": "https://youtube.com/@mayarivers",
+      "creditsBalance": 14,
+      "trustScore": 92,
+      "isAdmin": true,
+      "suspicious": false,
+      "dailyWatchRewardCount": 0,
+      "dailySubmitCount": 0,
+      "dailyLimitDate": "2026-05-28"
+    },
+    {
+      "authSubject": "demo|arjun",
+      "name": "Arjun Frames",
+      "niche": "Filmmaking",
+      "language": "English",
+      "youtubeChannelLink": "https://youtube.com/@arjunframes",
+      "creditsBalance": 7,
+      "trustScore": 84,
+      "isAdmin": false,
+      "suspicious": false,
+      "dailyWatchRewardCount": 0,
+      "dailySubmitCount": 0,
+      "dailyLimitDate": "2026-05-28"
+    },
+    {
+      "authSubject": "demo|nila",
+      "name": "Nila Eats",
+      "niche": "Food",
+      "language": "Tamil",
+      "youtubeChannelLink": "https://youtube.com/@nilaeats",
+      "creditsBalance": 21,
+      "trustScore": 76,
+      "isAdmin": false,
+      "suspicious": true,
+      "dailyWatchRewardCount": 0,
+      "dailySubmitCount": 0,
+      "dailyLimitDate": "2026-05-28"
+    }
+  ],
+  "videos": [
+    {
+      "ownerAuthSubject": "demo|arjun",
+      "videoUrl": "https://www.youtube.com/watch?v=_0nDNM0ZZag",
+      "videoId": "_0nDNM0ZZag",
+      "title": "PEDDI: Massa Massa (Full Audio): Ram Charan | Janhvi Kapoor | A R Rahman",
+      "niche": "Creator Education",
+      "language": "English",
+      "description": "Creator video discovered on CreatorLoop.",
+      "status": "active",
+      "requiredFeedback": true,
+      "declaredDurationSeconds": 223,
+      "inAppEngagements": 18,
+      "reportsCount": 0,
+      "boostCredits": 3
+    },
+    {
+      "ownerAuthSubject": "demo|nila",
+      "videoUrl": "https://youtube.com/shorts/aqz-KE-bpKQ",
+      "videoId": "aqz-KE-bpKQ",
+      "title": "Street food plating in 20 seconds",
+      "niche": "Food",
+      "language": "Tamil",
+      "description": "Does the title match the payoff?",
+      "status": "active",
+      "requiredFeedback": false,
+      "declaredDurationSeconds": 25,
+      "inAppEngagements": 31,
+      "reportsCount": 2,
+      "boostCredits": 0
+    }
+  ]
+}
